@@ -42,6 +42,11 @@ MCPでAIとPostgresを連携させる。
   ```
 
 ### 設定 5
+- AIサーバからpostgresへのアクセスを確認する
+  ```
+  psql -h 169.254.6.201 -U dbviewer -d postgres -p 54321
+  ```
+
 #### llama.cpp
 外部からのアクセスを許可する
 - ポート解放（9個）
