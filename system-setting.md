@@ -6,7 +6,7 @@ MCPでAIとPostgresを連携させる。
 ```
 | postgres      -設定 1|
 | linux         -設定 2|
-| VirtualBox    -設定 3|
+| VirtualBox    -設定 3|                 | llama.cpp   -設定 5|
 | mac 1         -設定 4|                 | AIサーバ     -設定 6|
     ↑                                        ↑
     ↓                                        ↓
@@ -41,22 +41,23 @@ MCPでAIとPostgresを連携させる。
   psql -U dbviewer -h 127.0.0.1 -d postgres -p 54321
   ```
 
+### 設定 5
+- 接続元を0.0.0.0で起動（デフォルトは127.0.0.1）
+  ```
+  llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0
+  ```
+
 ### 設定 6
 - AIサーバからpostgresへのアクセスを確認する
   ```
   psql -h 169.254.6.201 -U dbviewer -d postgres -p 54321
   ```
 
-#### llama.cpp
-外部からのアクセスを許可する
-- ポート解放（9個）
+- AIサービス用に外部からのアクセスを許可する（9個）
   ```
   ufw allow 9931:9939/tcp
   ```
-- 接続元を0.0.0.0で起動（デフォルトは127.0.0.1）
-  ```
-  llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0
-  ```
+
 
 ### 設定 7
 - mac 2からpostgresへのアクセスを確認する
