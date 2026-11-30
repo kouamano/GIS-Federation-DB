@@ -136,5 +136,5 @@ MCPでAIとPostgresを連携させる。
   psql -U dbviewer -h mac1 -d postgres -p 54321
   ```
 
-- ローカルネットからmac 1へのアクセスを仲介する
-  （準備中）（container を利用して rev-prox を構成予定）
+- ローカルネットからmac 1へのアクセスを仲介（許可）する
+  （設定中）
