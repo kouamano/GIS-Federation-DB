@@ -106,6 +106,22 @@ MCPでAIとPostgresを連携させる。
    cd container-app/tcp-relay/ #dockerfileがあるディレクトリ
    container build -t tcp-relay .
    ```
+7. コンテナ起動 container-app/tcp-relay/crun01.sh
+   ```
+   container run -d \
+    --name tcp-relay \
+    -p 0.0.0.0:54321:54321/tcp \
+    -p 0.0.0.0:9931:9931/tcp \
+    -p 0.0.0.0:9932:9932/tcp \
+    -p 0.0.0.0:9933:9933/tcp \
+    -p 0.0.0.0:9934:9934/tcp \
+    -p 0.0.0.0:9935:9935/tcp \
+    -p 0.0.0.0:9936:9936/tcp \
+    -p 0.0.0.0:9937:9937/tcp \
+    -p 0.0.0.0:9938:9938/tcp \
+    -p 0.0.0.0:9939:9939/tcp \
+    tcp-relay:latest
+   ```
    
 ### 設定 8
 - mac 2からpostgresへのアクセスを確認する
