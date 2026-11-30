@@ -61,7 +61,7 @@ MCPでAIとPostgresを連携させる。
 
 ### 設定 7
 1. container インストール
-  https://github.com/apple/container
+   https://github.com/apple/container
 2. container start
    ```
    container system start
@@ -70,7 +70,14 @@ MCPでAIとPostgresを連携させる。
    ```
    mkdir -p container-app/tcp-relay
    ```
-
+4. container-app/tcp-relay/dockerfile
+   ``` 
+   FROM alpine:latest
+   RUN apk add --no-cache socat
+   COPY relay.sh /relay.sh
+   RUN chmod +x /relay.sh
+   ENTRYPOINT ["/relay.sh"]
+   ```
 
 ### 設定 8
 - mac 2からpostgresへのアクセスを確認する
