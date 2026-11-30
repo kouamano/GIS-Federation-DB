@@ -127,6 +127,7 @@ MCPでAIとPostgresを連携させる。
 - 起動確認
   ```
   container ls
+  tcp-relay  docker.io/library/tcp-relay:latest                   linux  arm64  running  192.168.64.3/24  4     1024 MB  2026-11-30T07:23:06Z
   ```
 
 ### 設定 8
