@@ -62,7 +62,7 @@ MCPでAIとPostgresを連携させる。
 ### 設定 7
 1. container インストール
    https://github.com/apple/container
-2. container start
+2. container start （確認）
    ```
    container system start
    ```
@@ -82,7 +82,26 @@ MCPでAIとPostgresを連携させる。
    
    ENTRYPOINT ["/relay.sh"]
    ```
-
+5. container-app/tcp-relay/relay.sh
+   ```   
+   #!/bin/sh
+   
+   SERVER1="169.254.6.201" #mac
+   SERVER2="169.254.41.44" #AI
+   
+   # Server 1
+   socat TCP-LISTEN:54321,reuseaddr,fork \
+         TCP:${SERVER1}:54321 &
+   
+   # Server 2
+   for port in $(seq 9931 9939); do
+       socat TCP-LISTEN:${port},reuseaddr,fork \
+             TCP:${SERVER2}:${port} &
+   done
+   
+   wait
+   ```
+   
 ### 設定 8
 - mac 2からpostgresへのアクセスを確認する
   ```
