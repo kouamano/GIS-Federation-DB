@@ -59,6 +59,18 @@ MCPでAIとPostgresを連携させる。
   ufw allow 9931:9939/tcp
   ```
 
+### 設定 7
+1. container インストール
+  https://github.com/apple/container
+2. container start
+   ```
+   container system start
+   ```
+3. 作業ディレクトリ
+   ```
+   mkdir -p container-app/tcp-relay
+   ```
+
 
 ### 設定 8
 - mac 2からpostgresへのアクセスを確認する
