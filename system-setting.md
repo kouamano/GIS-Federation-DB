@@ -131,7 +131,7 @@ MCPでAIとPostgresを連携させる。
   ```
 
 ### 設定 8
-- mac 2 から mac 1 のpostgresへのアクセスを確認する
+- mac 2 から mac 1 のpostgresへのアクセスを確認する - OK
   ```
   psql -U dbviewer -h mac1 -d postgres -p 54321
   ```
