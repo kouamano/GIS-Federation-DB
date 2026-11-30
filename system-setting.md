@@ -86,7 +86,7 @@ MCPでAIとPostgresを連携させる。
    ```   
    #!/bin/sh
    
-   SERVER1="169.254.6.201" #mac
+   SERVER1="169.254.6.201" #mac 1
    SERVER2="169.254.41.44" #AI
    
    # Server 1
