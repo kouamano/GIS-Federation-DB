@@ -73,9 +73,13 @@ MCPでAIとPostgresを連携させる。
 4. container-app/tcp-relay/dockerfile
    ``` 
    FROM alpine:latest
+   
    RUN apk add --no-cache socat
+   
    COPY relay.sh /relay.sh
+   
    RUN chmod +x /relay.sh
+   
    ENTRYPOINT ["/relay.sh"]
    ```
 
