@@ -101,6 +101,11 @@ MCPでAIとPostgresを連携させる。
    
    wait
    ```
+6. ビルド
+   ```
+   cd container-app/tcp-relay/ #dockerfileがあるディレクトリ
+   container build -t tcp-relay .
+   ```
    
 ### 設定 8
 - mac 2からpostgresへのアクセスを確認する
