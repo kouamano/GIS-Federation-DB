@@ -122,7 +122,13 @@ MCPでAIとPostgresを連携させる。
     -p 0.0.0.0:9939:9939/tcp \
     tcp-relay:latest
    ```
-   
+
+
+- 起動確認
+  ```
+  container ls
+  ```
+
 ### 設定 8
 - mac 2からpostgresへのアクセスを確認する
   ```
