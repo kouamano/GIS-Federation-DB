@@ -64,7 +64,7 @@ MCPでAIとPostgresを連携させる。
   ufw allow 9931:9939/tcp
   ```
 
-### 設定 7 (選択しない)
+### 設定 7 (ペンディング)
 以下の設定は不十分であり、十全に機能しない。 → 設定 8
 
 1. container インストール
@@ -128,7 +128,7 @@ MCPでAIとPostgresを連携させる。
   tcp-relay  docker.io/library/tcp-relay:latest                   linux  arm64  running  192.168.64.3/24  4     1024 MB  2026-11-30T07:23:06Z
   ```
 
-### 設定 8 (選択する)
+### 設定 8 (こちらを選択する)
 - mac 2 から mac 1 のpostgresへのアクセスを確認する - OK
   ```
   psql -U dbviewer -h mac1 -d postgres -p 54321
