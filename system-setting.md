@@ -150,7 +150,7 @@ MCPでAIとPostgresを連携させる。
 
   - bin/net/scat-ai (llama.cpp)
     ```
-    ocat -d -d \
+    socat -d -d \
     TCP-LISTEN:9931,bind=172.29.1.24,reuseaddr,fork \
     TCP:169.254.41.44:9931
     ```
