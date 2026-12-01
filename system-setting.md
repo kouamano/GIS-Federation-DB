@@ -1,8 +1,9 @@
 # システム設定の例
 ## 構成例 1
-ローカルネットの他のマシンからpostgresとAIサーバにアクセスできる様にする。
+ローカルネットの他のマシンからpostgresとAIサーバにアクセスできる様にする。 - OK
 
-MCPでAIとPostgresを連携させる。
+MCPでAIとPostgresを連携させる。 - 未構築
+
 ```
 | postgres      -設定 1|
 | linux         -設定 2|
