@@ -25,6 +25,7 @@ MCPでAIとPostgresを連携させる。
     ↓
 | PC            -設定 9|
 ```
+設定 7 もしくは　設定 8 のどちらかを選択する。
 
 ### 設定 1
 - pg_hba.conf の設定: アクセス元のIPアドレスを許可する
@@ -63,7 +64,7 @@ MCPでAIとPostgresを連携させる。
   ufw allow 9931:9939/tcp
   ```
 
-### 設定 7 (不要)
+### 設定 7 (選択しない)
 1. container インストール
    https://github.com/apple/container
 2. container start （確認）
@@ -134,7 +135,7 @@ MCPでAIとPostgresを連携させる。
   tcp-relay  docker.io/library/tcp-relay:latest                   linux  arm64  running  192.168.64.3/24  4     1024 MB  2026-11-30T07:23:06Z
   ```
 
-### 設定 8
+### 設定 8 (選択する)
 - mac 2 から mac 1 のpostgresへのアクセスを確認する - OK
   ```
   psql -U dbviewer -h mac1 -d postgres -p 54321
