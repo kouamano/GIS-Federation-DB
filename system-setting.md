@@ -156,7 +156,9 @@ MCPでAIとPostgresを連携させる。
     ```
 
 ### 設定 9
-- 特に設定はない、mac 2を通してpostgresへの接続を確認する - 通らない
+- 特に設定はない、mac 2を通してpostgresへの接続を確認する - OK
   ```
   psql -U dbviewer -h osamanoina -d postgres -p 54321
   ```
+- mac 2を通してllama.cppに接続する - OK
+  ブラウザで 'osamanoina:9931' に接続
