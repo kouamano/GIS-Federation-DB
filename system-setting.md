@@ -141,14 +141,14 @@ MCPでAIとPostgresを連携させる。
   psql -U dbviewer -h mac1 -d postgres -p 54321
   ```
 - socatでソケットを中継する（一般ユーザーでOK）
-  - pgspl
+  - bin/net/scat-pg (pgsql)
     ```
     socat -d -d \
     TCP-LISTEN:54321,bind=172.29.1.24,reuseaddr,fork \
     TCP:169.254.6.201:54321
     ```
 
-  - llama.cpp
+  - bin/net/scat-ai (llama.cpp)
     ```
     ocat -d -d \
     TCP-LISTEN:9931,bind=172.29.1.24,reuseaddr,fork \
