@@ -140,8 +140,7 @@ MCPでAIとPostgresを連携させる。
   ```
   psql -U dbviewer -h 127.0.0.1 -d postgres -p 54321
   ```
-
-- ローカルネットからmac 1へのアクセスを仲介（許可）する
+- ローカルネットからmac 1へのアクセスを許可を調査中 https://github.com/kouamano/GIS-Federation-DB/issues/2
   （設定中）
 
 ### 設定 9
