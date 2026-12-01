@@ -103,7 +103,6 @@ MCPでAIとPostgresを連携させる。
    # Server 2
    socat TCP-LISTEN:9931,reuseaddr,fork \
          TCP:${SERVER2}:9931 &
-   done
    
    wait
    ```
