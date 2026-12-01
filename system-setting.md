@@ -143,3 +143,9 @@ MCPでAIとPostgresを連携させる。
 
 - ローカルネットからmac 1へのアクセスを仲介（許可）する
   （設定中）
+
+### 設定 9
+- 特に設定はない、mac 2を通してpostgresへの接続を確認する - 通らない
+  ```
+  psql -U dbviewer -h osamanoina -d postgres -p 54321
+  ```
