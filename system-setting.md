@@ -101,9 +101,8 @@ MCPでAIとPostgresを連携させる。
          TCP:${SERVER1}:54321 &
    
    # Server 2
-   for port in $(seq 9931 9939); do
-       socat TCP-LISTEN:${port},reuseaddr,fork \
-             TCP:${SERVER2}:${port} &
+   socat TCP-LISTEN:9931,reuseaddr,fork \
+         TCP:${SERVER2}:9931 &
    done
    
    wait
@@ -119,14 +118,6 @@ MCPでAIとPostgresを連携させる。
     --name tcp-relay \
     -p 0.0.0.0:54321:54321/tcp \
     -p 0.0.0.0:9931:9931/tcp \
-    -p 0.0.0.0:9932:9932/tcp \
-    -p 0.0.0.0:9933:9933/tcp \
-    -p 0.0.0.0:9934:9934/tcp \
-    -p 0.0.0.0:9935:9935/tcp \
-    -p 0.0.0.0:9936:9936/tcp \
-    -p 0.0.0.0:9937:9937/tcp \
-    -p 0.0.0.0:9938:9938/tcp \
-    -p 0.0.0.0:9939:9939/tcp \
     tcp-relay:latest
    ```
 
