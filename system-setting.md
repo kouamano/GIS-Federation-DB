@@ -136,9 +136,9 @@ MCPでAIとPostgresを連携させる。
   ```
   psql -U dbviewer -h mac1 -d postgres -p 54321
   ```
-- 他のPCからmac2を通してpostgresへのアクセスを確認する - 通らない（mac2のlocalhostからも通らない）
+- mac2の 127.0.0.1 からpostgresへのアクセスを確認する - 通らない
   ```
-  psql -U dbviewer -h mac2 -d postgres -p 54321
+  psql -U dbviewer -h 127.0.0.1 -d postgres -p 54321
   ```
 
 - ローカルネットからmac 1へのアクセスを仲介（許可）する
