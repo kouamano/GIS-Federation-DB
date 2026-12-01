@@ -63,7 +63,7 @@ MCPでAIとPostgresを連携させる。
   ufw allow 9931:9939/tcp
   ```
 
-### 設定 7
+### 設定 7 (不要)
 1. container インストール
    https://github.com/apple/container
 2. container start （確認）
@@ -139,12 +139,12 @@ MCPでAIとPostgresを連携させる。
   ```
   psql -U dbviewer -h mac1 -d postgres -p 54321
   ```
-- mac2の 127.0.0.1 からpostgresへのアクセスを確認する - 通らない
+- socatでソケットを中継する（一般ユーザーでOK）
   ```
-  psql -U dbviewer -h 127.0.0.1 -d postgres -p 54321
+  socat -d -d \
+  TCP-LISTEN:54321,bind=172.29.1.24,reuseaddr,fork \
+  TCP:169.254.6.201:54321
   ```
-- ローカルネットからmac 1へのアクセスを許可を調査中 https://github.com/kouamano/GIS-Federation-DB/issues/2
-  （設定中）
 
 ### 設定 9
 - 特に設定はない、mac 2を通してpostgresへの接続を確認する - 通らない
