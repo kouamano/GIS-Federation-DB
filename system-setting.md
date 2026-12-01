@@ -65,6 +65,8 @@ MCPでAIとPostgresを連携させる。
   ```
 
 ### 設定 7 (選択しない)
+以下の設定は不十分であり、十全に機能しない。 → 設定 8
+
 1. container インストール
    https://github.com/apple/container
 2. container start （確認）
