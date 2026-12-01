@@ -141,11 +141,19 @@ MCPでAIとPostgresを連携させる。
   psql -U dbviewer -h mac1 -d postgres -p 54321
   ```
 - socatでソケットを中継する（一般ユーザーでOK）
-  ```
-  socat -d -d \
-  TCP-LISTEN:54321,bind=172.29.1.24,reuseaddr,fork \
-  TCP:169.254.6.201:54321
-  ```
+  - pgspl
+    ```
+    socat -d -d \
+    TCP-LISTEN:54321,bind=172.29.1.24,reuseaddr,fork \
+    TCP:169.254.6.201:54321
+    ```
+
+  - llama.cpp
+    ```
+    ocat -d -d \
+    TCP-LISTEN:9931,bind=172.29.1.24,reuseaddr,fork \
+    TCP:169.254.41.44:9931
+    ```
 
 ### 設定 9
 - 特に設定はない、mac 2を通してpostgresへの接続を確認する - 通らない
