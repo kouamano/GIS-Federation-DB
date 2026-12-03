@@ -8,7 +8,7 @@
 
 ### 本番用
 
-## user
+## User
 gisuser
 
 ## 接続元
@@ -29,7 +29,7 @@ gisuser
 
 ### 本番用
 
-## copy
+## Copy
 ### テスト
 
 ```
