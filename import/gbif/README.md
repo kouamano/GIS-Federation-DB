@@ -29,6 +29,9 @@ gisuser
 - 作成の記録: GBIF.nb
 
 ### 本番用
+- ホスト: VMのホスト上のデータ
+- file: /Users/kouamano/gitsrc/GIS-Federation-DB/import/gbif/export.csv
+- 作成の記録: GBIF.nb
 
 ## Copy
 ### テスト
