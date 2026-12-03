@@ -21,6 +21,7 @@ gisuser
 ## データ
 - ホスト: VMのホスト上のデータ
 - file: /Users/kouamano/gitsrc/GIS-Federation-DB/testdata/ex.csv
+- 作成の記録: GBIF.nb
 
 ## copy
 ```
