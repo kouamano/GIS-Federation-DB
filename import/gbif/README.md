@@ -46,3 +46,7 @@ COPY 21
 ```
 % psql -h 127.0.0.1 -U gisuser -d "01a1d2e2-5476-74e6-982b-6158fd9d9006" -p 54321 -c "\copy \"public\".\"01a23ae1-6564-75e4-9be8-a4c04caed95e\" FROM '/Users/kouamano/gitsrc/GIS-Federation-DB/import/gbif/export.csv' WITH (FORMAT CSV, HEADER TRUE, ENCODING 'UTF8')"
 ```
+
+
+## STATUS
+本番で失敗、GISにMissingがあるのでこのフィールドを削除する。
