@@ -49,5 +49,12 @@ Password for user gisuser:
 COPY 4200551
 ```
 
+### アクセス確認
+PC -> mac 2 -> mac 1 -> 
+```
+psql -U dbviewer -h osamanoina -d 01a1d2e2-5476-74e6-982b-6158fd9d9006 -p 54321
+```
+OK
+
 ## STATUS
 成功
