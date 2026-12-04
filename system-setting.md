@@ -72,7 +72,7 @@ MCPでAIとPostgresを連携させる。 - 未構築
 準備中
 
 ### 設定 9 (ペンディング)
-以下の設定は不十分であり、十全に機能しない。 → 設定 8
+以下の設定は不十分であり、十全に機能しない。 → 設定 10
 
 1. container インストール
    https://github.com/apple/container
