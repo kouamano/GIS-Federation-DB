@@ -140,7 +140,7 @@ spatial_ref_sys
 ```
 OK。
 
-しかし、複数のDBを切り替えて使うことはできなさそう。 #6
+しかし、複数のDBを切り替えて使うことはできなさそう。 https://github.com/kouamano/GIS-Federation-DB/issues/6 
 一般的にはMCPが対応している機能だが、できない原因調査は困難。
 たとえば、以下の設定で最初のDBにしか接続しない。サーバーは起動する。
 
