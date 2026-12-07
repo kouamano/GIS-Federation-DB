@@ -37,6 +37,7 @@ MCPでAIとPostgresを連携させる。 - 未構築
   ```
 
 - 公開するDATABASEのTABLEに対してアクセスユーザーをGRANTする
+  
   DBに接続
   ```
   psql 01a1d2e2-5476-74e6-982b-6158fd9d9006
