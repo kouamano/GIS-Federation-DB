@@ -91,17 +91,32 @@ MCPでAIとPostgresを連携させる。 - 未構築
     }
     ```
 
-#### llamaサーバー起動
+#### llamaサーバー（+MCPサーバー）起動
 MCP設定すると、api-keyを必須として要求される。
 ```
 0.00.923.535 E srv  server_setup: security: server tools, MCP servers or MCP proxy are enabled on a non-loopback address without an API key
 0.00.923.538 E srv  server_setup: set --api-key, bind to 127.0.0.1, or pass --allow-unauthenticated-tools on a trusted network
 ```
 
-APIキーを設定して起動
+APIキーを設定して起動、これでMCPサーバーも起動しているはず。
 ```
 ./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config ~/mcp/postgresql/mcp.json --api-key "098496FC-30B1-49EA-85A2-5BE1C294589E"
 ```
+
+MCPサーバー（UI）の確認
+```
+database postgres に接続して database 一覧を取得してください。
+```
+```
+現在利用可能なデータベースは以下の通りです：
+
+postgres
+gisfederation
+template1
+template0
+01a1d2e2-5476-74e6-982b-6158fd9d9006
+```
+OK。
 
 ### 設定 7
 準備中
