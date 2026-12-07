@@ -109,7 +109,7 @@ MCPでAIとPostgresを連携させる。 - 未構築
             "/home/spark-user/mcp/postgresql/dist/index.js"
           ],
           "env": {
-            "DATABASE_URL": "postgresql://dbviewer:<pgユーザーのパスワード>@169.254.6.201:54321/postgres"
+            "DATABASE_URL": "postgresql://dbviewer:<pgユーザーのパスワード>@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
           }
         }
       }
@@ -130,16 +130,10 @@ APIキーを設定して起動、これでMCPサーバーも起動している�
 
 MCPサーバー（UI）の確認
 ```
-database postgres に接続して database 一覧を取得してください。
+接続しているDBのテーブル一覧を表示してください。
 ```
 ```
-現在利用可能なデータベースは以下の通りです：
 
-postgres
-gisfederation
-template1
-template0
-01a1d2e2-5476-74e6-982b-6158fd9d9006
 ```
 OK。
 
