@@ -65,6 +65,15 @@ MCPでAIとPostgresを連携させる。 - 未構築
   ufw allow 9931:9939/tcp
   ```
 
+#### MCPサーバ
+- ビルドdir: /home/spark-user/mcp/postgresql
+- サーバーのビルド:
+  ```
+  git clone https://github.com/vallaksa/postgresql-mcp.git .
+  npm install
+  npm run build
+  ```
+
 ### 設定 7
 準備中
 
