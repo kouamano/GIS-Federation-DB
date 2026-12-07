@@ -73,7 +73,23 @@ MCPでAIとPostgresを連携させる。 - 未構築
   npm install
   npm run build
   ```
-
+- サーバーの設定
+  - /home/spark-user/mcp/postgresql/mcp.json
+    ```
+    {
+      "mcpServers": {
+        "postgresql": {
+          "command": "node",
+          "args": [
+            "/home/spark-user/mcp/postgresql/dist/index.js"
+          ],
+          "env": {
+            "DATABASE_URL": "postgresql://dbviewer:<pgユーザーのパスワード>@169.254.6.201:54321/postgres"
+          }
+        }
+      }
+    }
+    ```
 ### 設定 7
 準備中
 
