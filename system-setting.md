@@ -36,6 +36,30 @@ MCPでAIとPostgresを連携させる。 - 未構築
   host    all             all             172.17.185.71/16            scram-sha-256 #ローカルネットからのパスワードログインを許可
   ```
 
+- 公開するDATABASEのTABLEに対してアクセスユーザーをGRANTする
+  DBに接続
+  ```
+  psql 01a1d2e2-5476-74e6-982b-6158fd9d9006
+  ```
+
+  GRANT
+  ```
+  01a1d2e2-5476-74e6-982b-6158fd9d9006=# GRANT CONNECT ON DATABASE
+    "01a1d2e2-5476-74e6-982b-6158fd9d9006"
+  TO dbviewer;
+  
+  GRANT USAGE ON SCHEMA public TO dbviewer;
+  
+  GRANT SELECT ON TABLE
+    public."01a1d331-836d-7551-8f15-bda257c9273c",
+    public."01a23ae1-6564-75e4-9be8-a4c04caed95e"
+  TO dbviewer;
+  GRANT
+  GRANT
+  GRANT
+  ```
+
+
 ### 設定 2
 - 外部へのポート(5432)を開ける
 
