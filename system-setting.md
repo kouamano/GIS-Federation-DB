@@ -143,6 +143,38 @@ template0
 ```
 OK。
 
+しかし、複数のDBを切り替えて使うことはできなさそう。
+一般的にはMCPが対応している機能だが、できない原因調査は困難。
+たとえば、以下の設定で最初のDBにしか接続しない。サーバーは起動する。
+
+- /home/spark-user/mcp/postgresql/mcp.json_2.json
+  ```
+  {
+  "mcpServers": {
+  
+    "postgresql": {
+      "command": "node",
+      "args": [
+        "/home/spark-user/mcp/postgresql/dist/index.js"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/postgres"
+      }
+    },
+    "gbif": {
+      "command": "node",
+      "args": [
+        "/home/spark-user/mcp/postgresql/dist/index.js"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
+      }
+    }
+  
+  }
+  }
+  ```
+
 ### 設定 7
 準備中
 
