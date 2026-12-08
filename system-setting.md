@@ -150,7 +150,7 @@ systemdへの登録:
   systemctl start jupyterhub
   ```
 
-FW → 設定 3
+FW → 設定 2
 
 確認：
 - ローカルのブラウザで確認 → ログイン画面まで確認
