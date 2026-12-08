@@ -148,6 +148,12 @@ systemdへの登録:
   systemctl start jupyterhub
   ```
 
+FW
+```
+firewall-cmd --permanent --add-port=8000/tcp
+firewall-cmd --reload
+```
+
 ### 設定 2
 - 外部へのポート(5432)を開ける（postgres）
 
