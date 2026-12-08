@@ -154,6 +154,9 @@ firewall-cmd --permanent --add-port=8000/tcp
 firewall-cmd --reload
 ```
 
+確認：
+- ローカルのブラウザで確認 → ログイン画面まで確認
+
 ### 設定 2
 - 外部へのポート(5432)を開ける（postgres）
 
