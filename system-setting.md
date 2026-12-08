@@ -146,10 +146,11 @@ spatial_ref_sys
 ```
 OK。
 
-しかし、複数のDBを切り替えて使うことはできなさそう。 https://github.com/kouamano/GIS-Federation-DB/issues/6 
-一般的にはMCPが対応している機能だが、できない原因調査は困難。
-たとえば、以下の設定で最初のDBにしか接続しない。サーバーは起動する。
+ただし、（Qwen3.6の場合？）複数のDBを切り替えて使うには工夫が必要。 https://github.com/kouamano/GIS-Federation-DB/issues/6 
 
+MCPのツールとして複数のDBが使えることを認識させるため、 https://github.com/kouamano/GIS-Federation-DB/issues/6 のように段階的に会話を構築する必要がある。
+
+以下は複数DBの設定例
 - /home/spark-user/mcp/postgresql/mcp.json_2.json
   ```
   {
