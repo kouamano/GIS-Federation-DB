@@ -86,6 +86,8 @@ http-proxyのインストール：
 npm install -g configurable-http-proxy
 ```
 
+ひとまずの設定：linuxユーザーでのログイン
+
 設定ファイル用dir：
 ```
 mkdir -p /etc/jupyterhub
