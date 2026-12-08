@@ -42,7 +42,7 @@ MCPでAIとPostgresを連携させる。 - 未構築
   ```
   psql 01a1d2e2-5476-74e6-982b-6158fd9d9006
   ```
-
+  
   GRANT
   ```
   01a1d2e2-5476-74e6-982b-6158fd9d9006=# GRANT CONNECT ON DATABASE
@@ -57,6 +57,12 @@ MCPでAIとPostgresを連携させる。 - 未構築
   TO dbviewer;
   GRANT
   GRANT
+  GRANT
+  ```
+  
+  他のDBも
+  ```
+  gisfederation=# GRANT SELECT ON TABLE gisfederation TO dbviewer;
   GRANT
   ```
 
