@@ -1,8 +1,10 @@
 # システム設定の例
 ## 構成例 1
-ローカルネットの他のマシンからpostgresとAIサーバにアクセスできる様にする。 - OK
+ローカルネットの他のマシンからpostgresとAIサーバにアクセスできる様にする。
 
-MCPでAIとPostgresを連携させる。 - 未構築
+MCPでAIとPostgresを連携させる。
+
+AIにjupyterhubをつかって地理オブジェクトをplotさせる。
 
 ```
 |postgres      -設定 1.1|  |jupyterhub   -設定 1.2|
