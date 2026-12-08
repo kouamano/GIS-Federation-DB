@@ -4,7 +4,7 @@
 
 MCPでAIとPostgresを連携させる。
 
-AIにjupyterhubをつかって地理オブジェクトをplotさせる。
+AIにjupyterhubを使わせて地理オブジェクトをplotさせる。
 
 ```
 |postgres      -設定 1.1|  |jupyterhub   -設定 1.2|
