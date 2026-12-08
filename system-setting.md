@@ -158,10 +158,10 @@ FW → 設定 3
 ### 設定 2
 - 外部へのportを(5432)を開ける（postgres）
 - 外部へのportを(8000)開ける（jupyterhub）
-  '''
+  ```
   firewall-cmd --permanent --add-port=8000/tcp
   firewall-cmd --reload
-  '''
+  ```
 
 ### 設定 3
 - ポートフォワードする: 5432 -> 54321（postgres）
