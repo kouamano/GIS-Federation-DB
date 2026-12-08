@@ -69,7 +69,77 @@ AIにjupyterhubをつかって地理オブジェクトをplotさせる。
   ```
 
 ### 設定 1.2
-準備中
+python3 nodejs npmをインストール。
+
+jupyterhubのインストール：
+```
+mkdir -p /opt/jupyterhub
+python3.11 -m venv /opt/jupyterhub
+/opt/jupyterhub/bin/python -m pip install --upgrade pip
+/opt/jupyterhub/bin/pip install \
+    jupyterhub \
+    jupyterlab
+```
+
+http-proxyのインストール：
+```
+npm install -g configurable-http-proxy
+```
+
+設定ファイル用dir：
+```
+mkdir -p /etc/jupyterhub
+mkdir -p /var/lib/jupyterhub
+```
+内容:
+- /etc/jupyterhub/jupyterhub_config.py
+  ```
+  c = get_config()
+  
+  # 全ネットワークインターフェースで待ち受ける
+  c.JupyterHub.bind_url = 'http://0.0.0.0:8000'
+  
+  # Hub内部のデータベース
+  c.JupyterHub.db_url = 'sqlite:////var/lib/jupyterhub/jupyterhub.sqlite'
+  
+  # Cookie secret
+  c.JupyterHub.cookie_secret_file = '/var/lib/jupyterhub/cookie_secret'
+  
+  # 認証：Linux PAM
+  # 認証に成功した既存Linuxユーザーを許可
+  c.Authenticator.allow_all = True
+  
+  # Linuxユーザーの自動作成はしない
+  c.LocalAuthenticator.create_system_users = False
+  
+  # 起動後のデフォルト画面
+  c.Spawner.default_url = '/lab'
+  ```
+
+systemdへの登録:
+- /etc/systemd/system/jupyterhub.service
+  ```
+  [Unit]
+  Description=JupyterHub
+  After=network.target
+  
+  [Service]
+  Type=simple
+  User=root
+  WorkingDirectory=/var/lib/jupyterhub
+  
+  Environment="PATH=/opt/jupyterhub/bin:/usr/local/bin:/usr/bin:/bin"
+  
+  ExecStart=/opt/jupyterhub/bin/jupyterhub \
+      -f /etc/jupyterhub/jupyterhub_config.py
+  
+  Restart=on-failure
+  RestartSec=5
+  
+  [Install]
+  WantedBy=multi-user.target
+  ```
+
 
 ### 設定 2
 - 外部へのポート(5432)を開ける（postgres）
