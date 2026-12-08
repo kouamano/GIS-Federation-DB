@@ -156,15 +156,16 @@ FW → 設定 3
 - ローカルのブラウザで確認 → ログイン画面まで確認
 
 ### 設定 2
-- 外部へのポート(5432)を開ける（postgres）
-
-### 設定 3
-- ポートフォワードする: 5432 -> 54321（postgres）
-- ポートフォワードする: 8000 -> 8000（jupyterhub）
+- 外部へのportを(5432)を開ける（postgres）
+- 外部へのportを(8000)開ける（jupyterhub）
   '''
   firewall-cmd --permanent --add-port=8000/tcp
   firewall-cmd --reload
   '''
+
+### 設定 3
+- ポートフォワードする: 5432 -> 54321（postgres）
+
 
 ### 設定 4
 - 特に設定はない、mac 1からpostgresへのアクセスを確認する
