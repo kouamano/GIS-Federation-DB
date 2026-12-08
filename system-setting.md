@@ -76,7 +76,7 @@ python3 nodejs npmをインストール。
 jupyterhubのインストール：
 ```
 mkdir -p /opt/jupyterhub
-python3.11 -m venv /opt/jupyterhub
+python3 -m venv /opt/jupyterhub
 /opt/jupyterhub/bin/python -m pip install --upgrade pip
 /opt/jupyterhub/bin/pip install \
     jupyterhub \
