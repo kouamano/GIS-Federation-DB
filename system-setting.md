@@ -139,7 +139,12 @@ systemdへの登録:
   [Install]
   WantedBy=multi-user.target
   ```
-
+- reload
+  ```
+  systemctl daemon-reload
+  systemctl enable jupyterhub
+  systemctl start jupyterhub
+  ```
 
 ### 設定 2
 - 外部へのポート(5432)を開ける（postgres）
