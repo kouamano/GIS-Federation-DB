@@ -31,22 +31,22 @@ AIにjupyterhubをつかって地理オブジェクトをplotさせる。
 *:どちらかを選択する。
 
 ### 設定 1.1
-- pg_hba.conf の設定: アクセス元のIPアドレスを許可する
-  ```
+pg_hba.conf の設定: アクセス元のIPアドレスを許可する
+```
   host    all             all             10.0.2.2/24            scram-sha-256 #ホストからのパスワードログインを許可
   host    all             all             169.254.6.200/16            scram-sha-256 #プライベートネットからのパスワードログインを許可
   host    all             all             172.17.185.71/16            scram-sha-256 #ローカルネットからのパスワードログインを許可
-  ```
+```
 
-- 公開するDATABASEのTABLEに対してアクセスユーザーをGRANTする
+公開するDATABASEのTABLEに対してアクセスユーザーをGRANTする
   
-  DBに接続
-  ```
+DBに接続
+```
   psql 01a1d2e2-5476-74e6-982b-6158fd9d9006
-  ```
+```
   
-  GRANT
-  ```
+GRANT
+```
   01a1d2e2-5476-74e6-982b-6158fd9d9006=# GRANT CONNECT ON DATABASE
     "01a1d2e2-5476-74e6-982b-6158fd9d9006"
   TO dbviewer;
@@ -60,13 +60,15 @@ AIにjupyterhubをつかって地理オブジェクトをplotさせる。
   GRANT
   GRANT
   GRANT
-  ```
+```
   
-  他のDBも必要に応じてGRANTしていく
-  ```
+他のDBも必要に応じてGRANTしていく
+```
   gisfederation=# GRANT SELECT ON TABLE gisfederation TO dbviewer;
   GRANT
-  ```
+```
+
+FW → 設定 2
 
 ### 設定 1.2
 python3 nodejs npmをインストール。
@@ -148,11 +150,7 @@ systemdへの登録:
   systemctl start jupyterhub
   ```
 
-FW
-```
-firewall-cmd --permanent --add-port=8000/tcp
-firewall-cmd --reload
-```
+FW → 設定 3
 
 確認：
 - ローカルのブラウザで確認 → ログイン画面まで確認
@@ -162,6 +160,11 @@ firewall-cmd --reload
 
 ### 設定 3
 - ポートフォワードする: 5432 -> 54321（postgres）
+- ポートフォワードする: 8000 -> 8000（jupyterhub）
+  '''
+  firewall-cmd --permanent --add-port=8000/tcp
+  firewall-cmd --reload
+  '''
 
 ### 設定 4
 - 特に設定はない、mac 1からpostgresへのアクセスを確認する
