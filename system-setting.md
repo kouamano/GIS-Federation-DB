@@ -60,7 +60,7 @@ MCPでAIとPostgresを連携させる。 - 未構築
   GRANT
   ```
   
-  他のDBも
+  他のDBも必要に応じてGRANTしていく
   ```
   gisfederation=# GRANT SELECT ON TABLE gisfederation TO dbviewer;
   GRANT
