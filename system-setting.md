@@ -150,32 +150,43 @@ OK。
 
 MCPのツールとして複数のDBが使えることを認識させるため、 https://github.com/kouamano/GIS-Federation-DB/issues/6 のように段階的に会話を構築する必要がある。
 
-以下は複数DBの設定例
-- /home/spark-user/mcp/postgresql/mcp.json_2.json
+以下は上記会話に対応する設定例
+- /home/spark-user/mcp/postgresql/mcp.json.3
   ```
   {
-  "mcpServers": {
-  
-    "postgresql": {
-      "command": "node",
-      "args": [
-        "/home/spark-user/mcp/postgresql/dist/index.js"
-      ],
-      "env": {
-        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/postgres"
+    "mcpServers": {
+    
+      "postgresql": {
+        "command": "node",
+        "args": [
+          "/home/spark-user/mcp/postgresql/dist/index.js"
+        ],
+        "env": {
+          "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/postgres"
+        }
+      },
+      
+      "gisfederation": {
+        "command": "node",
+        "args": [
+          "/home/spark-user/mcp/postgresql/dist/index.js"
+        ],
+        "env": {
+          "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/gisfederation"
+        }
+      },
+      
+      "gbif": {
+        "command": "node",
+        "args": [
+          "/home/spark-user/mcp/postgresql/dist/index.js"
+        ],
+        "env": {
+          "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
+        }
       }
-    },
-    "gbif": {
-      "command": "node",
-      "args": [
-        "/home/spark-user/mcp/postgresql/dist/index.js"
-      ],
-      "env": {
-        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
-      }
+      
     }
-  
-  }
   }
   ```
 
