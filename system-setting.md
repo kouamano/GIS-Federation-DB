@@ -219,6 +219,24 @@ JairoCloud用（未実装）
   ```
 - サーバーの設定:
   - /home/spark-user/mcp/config/mcp.json (共通設定ファイル)
+    ```
+    {
+    "mcpServers": ...
+    #以下を追加
+    "jairo": {
+      "command": "node",
+      "args": [
+        "/home/spark-user/mcp/jairo/dist/index.js"
+      ],
+      "env": {
+        "JAIRO_OAI_BASE_URL": "https://対象リポジトリ/oai",
+        "JAIRO_SEARCH_URL": "https://対象リポジトリ/api/opensearch/search"
+      }
+    }
+    #以上を追加
+    }
+    
+    ```
 
 #### llamaサーバー（+MCPサーバー）起動
 MCP設定すると、api-keyを必須として要求される。
