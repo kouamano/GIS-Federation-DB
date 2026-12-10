@@ -230,7 +230,7 @@ MCP設定すると、api-keyを必須として要求される。
 
 APIキーを設定して起動、これでMCPサーバーも起動しているはず。
 ```
-./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config ~/mcp/config/mcp.json --api-key "098496FC-30B1-49EA-85A2-5BE1C294589E"
+./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config ~/mcp/config/mcp.json.3 --api-key "098496FC-30B1-49EA-85A2-5BE1C294589E"
 ```
 
 MCPサーバー（UI）の確認
