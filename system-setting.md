@@ -229,8 +229,8 @@ JairoCloud用（未実装）
         "/home/spark-user/mcp/jairo/dist/index.js"
       ],
       "env": {
-        "JAIRO_OAI_BASE_URL": "https://対象リポジトリ/oai",
-        "JAIRO_SEARCH_URL": "https://対象リポジトリ/api/opensearch/search"
+        "JAIRO_OAI_BASE_URL": "https://ir.kagoshima-u.ac.jp/oai",
+        "JAIRO_SEARCH_URL": "https://ir.kagoshima-u.ac.jp/api/opensearch/search"
       }
     }
     #以上を追加
