@@ -191,7 +191,7 @@ postgres用
   npm run build
   ```
 - サーバーの設定
-  - /home/spark-user/mcp/postgresql/mcp.json （場所を変更予定）
+  - /home/spark-user/mcp/postgresql/mcp.json （場所を変更予定 → 共通設定とする）
     ```
     {
       "mcpServers": {
