@@ -191,7 +191,7 @@ postgres用
   npm run build
   ```
 - サーバーの設定
-  - /home/spark-user/mcp/postgresql/mcp.json
+  - /home/spark-user/mcp/postgresql/mcp.json （場所を変更予定）
     ```
     {
       "mcpServers": {
@@ -208,7 +208,7 @@ postgres用
     }
     ```
 
-JairoCloud用
+JairoCloud用（未実装）
 - ビルドdir: /home/spark-user/mcp/jairo
 - サーバーのビルド:
   ```
@@ -217,6 +217,8 @@ JairoCloud用
   npm install
   npm run build
   ```
+
+
 #### llamaサーバー（+MCPサーバー）起動
 MCP設定すると、api-keyを必須として要求される。
 ```
