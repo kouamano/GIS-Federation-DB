@@ -207,6 +207,7 @@ postgres用
       }
     }
     ```
+  - /home/spark-user/mcp/config/mcp.json (共通設定ファイル)
 
 JairoCloud用（未実装）
 - ビルドdir: /home/spark-user/mcp/jairo
@@ -217,7 +218,8 @@ JairoCloud用（未実装）
   npm install
   npm run build
   ```
-
+- サーバーの設定:
+  - /home/spark-user/mcp/config/mcp.json (共通設定ファイル)
 
 #### llamaサーバー（+MCPサーバー）起動
 MCP設定すると、api-keyを必須として要求される。
