@@ -208,7 +208,7 @@ postgres用
     }
     ```
 
-JairoCloud用（未実装）
+JairoCloud用（ロードされるがtoolは0）
 - ビルドdir: /home/spark-user/mcp/jairo
 - サーバーのビルド:
   ```
