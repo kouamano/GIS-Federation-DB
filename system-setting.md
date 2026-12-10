@@ -191,7 +191,7 @@ postgres用
   npm run build
   ```
 - サーバーの設定
-  - /home/spark-user/mcp/config/mcp.json （サービスの共通設定ファイル）
+  - /home/spark-user/mcp/config/mcp.json （共通設定ファイル）
     ```
     {
       "mcpServers": {
@@ -218,7 +218,7 @@ JairoCloud用（未実装）
   npm run build
   ```
 - サーバーの設定:
-  - /home/spark-user/mcp/config/mcp.json (共通設定ファイル)
+  - /home/spark-user/mcp/config/mcp.json (共通設定ファイルに以下を追加)
     ```
     {
     "mcpServers": ...
