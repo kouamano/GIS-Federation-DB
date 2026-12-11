@@ -233,6 +233,23 @@ OAI-PMH用
      }
   ```
 
+単純URLフェッチ
+- ビルドdir: /home/spark-user/mcp/mcp-server-fetch
+- インストール:
+  ```
+  uv tool install mcp-server-fetch
+  ```
+
+- サーバーの設定: つぎの設定を共通ファイルに追加する
+  ```
+  "fetch": {
+    "command": "/home/spark-user/.local/bin/uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
+  }
+  ```
+
 
 #### llamaサーバー（+MCPサーバー）起動
 MCP設定すると、api-keyを必須として要求される。
