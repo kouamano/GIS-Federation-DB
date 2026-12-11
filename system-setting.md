@@ -295,7 +295,7 @@ MCPのツールとして複数のDBが使えることを認識させるため、
           "/home/spark-user/mcp/postgresql/dist/index.js"
         ],
         "env": {
-          "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/postgres"
+          "DATABASE_URL": "postgresql://dbviewer:<パスワード>@169.254.6.201:54321/postgres"
         }
       },
       
@@ -305,7 +305,7 @@ MCPのツールとして複数のDBが使えることを認識させるため、
           "/home/spark-user/mcp/postgresql/dist/index.js"
         ],
         "env": {
-          "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/gisfederation"
+          "DATABASE_URL": "postgresql://dbviewer:<パスワード>@169.254.6.201:54321/gisfederation"
         }
       },
       
@@ -315,7 +315,7 @@ MCPのツールとして複数のDBが使えることを認識させるため、
           "/home/spark-user/mcp/postgresql/dist/index.js"
         ],
         "env": {
-          "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
+          "DATABASE_URL": "postgresql://dbviewer:<パスワード>@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
         }
       }
       
