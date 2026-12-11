@@ -185,7 +185,7 @@ FW → 設定 2
   llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0
   ```
 
-#### MCPサーバ
+#### MCPサーバの設定
 postgres用
 - ビルドdir: /home/spark-user/mcp/postgresql
 - サーバーのビルド:
