@@ -341,68 +341,20 @@ MCPのツールとして複数のDBが使えることを認識させるため、
 ### 設定 8
 準備中
 
-### 設定 9 (ペンディング)
-以下の設定は不十分であり、十全に機能しない。 → 設定 10
-
+### 設定 9 （とりあえずcontainerは立てるが利用しない）
 1. container インストール
    https://github.com/apple/container
 2. container start （確認）
    ```
    container system start
-   ```
-3. 作業ディレクトリ
-   ```
-   mkdir -p container-app/tcp-relay
-   ```
-4. container-app/tcp-relay/dockerfile
-   ``` 
-   FROM alpine:latest
-   
-   RUN apk add --no-cache socat
-   
-   COPY relay.sh /relay.sh
-   
-   RUN chmod +x /relay.sh
-   
-   ENTRYPOINT ["/relay.sh"]
-   ```
-5. container-app/tcp-relay/relay.sh
-   ```   
-   #!/bin/sh
-   
-   SERVER1="169.254.6.201" #mac 1
-   SERVER2="169.254.41.44" #AI
-   
-   # Server 1
-   socat TCP-LISTEN:54321,reuseaddr,fork \
-         TCP:${SERVER1}:54321 &
-   
-   # Server 2
-   socat TCP-LISTEN:9931,reuseaddr,fork \
-         TCP:${SERVER2}:9931 &
-   
-   wait
-   ```
-6. ビルド
-   ```
-   cd container-app/tcp-relay/ #dockerfileがあるディレクトリ
-   container build -t tcp-relay .
-   ```
-7. コンテナ起動 container-app/tcp-relay/crun01.sh
-   ```
-   container run -d \
-    --name tcp-relay \
-    -p 0.0.0.0:54321:54321/tcp \
-    -p 0.0.0.0:9931:9931/tcp \
-    tcp-relay:latest
+   container list
+   ID  IMAGE  OS  ARCH  STATE  IP  CPUS  MEMORY  STARTED
+   （空）
    ```
 
 
-- 起動確認
-  ```
-  container ls
-  tcp-relay  docker.io/library/tcp-relay:latest                   linux  arm64  running  192.168.64.3/24  4     1024 MB  2026-11-30T07:23:06Z
-  ```
+
+
 
 ### 設定10 (こちらを選択する)
 #### ロードバランスしない （それぞれを異なるAIとして使う）
