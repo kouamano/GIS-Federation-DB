@@ -213,7 +213,7 @@ OAI-PMH用
 - ビルドdir: /home/spark-user/mcp/oai-pmh-mcp
   
   https://github.com/mpasternak/oai-pmh-mcp  をクローンする
-    - 環境設定
+    - 環境設定:
       uv をインストールする / oai-pmh-mcp をインストールする
       ```
       uv tool install oai-pmh-mcp
