@@ -212,14 +212,13 @@ postgres用
 OAI-PMH用
 - ビルドdir: /home/spark-user/mcp/oai-pmh-mcp
   
-  https://github.com/mpasternak/oai-pmh-mcp  をクローンする
-    - 環境設定:
-      uv をインストールする / oai-pmh-mcp をインストールする
+  https://github.com/mpasternak/oai-pmh-mcp  をインストールする
+    - uv をインストールする
+    - oai-pmh-mcp をインストールする
       ```
       uv tool install oai-pmh-mcp
       ```
-- ビルド
-  上記ページに従いビルドする
+
 - サーバーの設定: つぎの設定を共通ファイルに追加する
   ```
       "oai-pmh": { 
