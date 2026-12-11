@@ -215,7 +215,7 @@ postgres用
 OAI-PMH用
 - ビルドdir: /home/spark-user/mcp/oai-pmh-mcp
   
-  https://github.com/mpasternak/oai-pmh-mcp  をインストールする
+-  https://github.com/mpasternak/oai-pmh-mcp をインストールする
     - uv をインストールする
     - oai-pmh-mcp をインストールする
       ```
@@ -238,7 +238,9 @@ OAI-PMH用
 
 単純URLフェッチ
 - ビルドdir: /home/spark-user/mcp/mcp-server-fetch
-- インストール:
+- mcp-server-fetch インストール:
+  - uvをインストールする
+  - mcp-server-fetch をインストールする
   ```
   uv tool install mcp-server-fetch
   ```
