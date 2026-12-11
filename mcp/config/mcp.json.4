@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+
+    "postgresql": {
+      "command": "node",
+      "args": [
+        "/home/spark-user/mcp/postgresql/dist/index.js"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/postgres"
+      }
+    },
+
+    "gisfederation": {
+      "command": "node",
+      "args": [
+        "/home/spark-user/mcp/postgresql/dist/index.js"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/gisfederation"
+      }
+    },
+
+    "gbif": {
+      "command": "node",
+      "args": [
+        "/home/spark-user/mcp/postgresql/dist/index.js"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://dbviewer:0sj!m0sj!m@169.254.6.201:54321/01a1d2e2-5476-74e6-982b-6158fd9d9006"
+      }
+    },
+
+    "oai-pmh": { 
+      "command": "/home/spark-user/.local/bin/uvx",
+        "args":
+          [
+            "--refresh",
+            "--with",
+            "mcp>=1.2.0,<2.0.0",
+            "oai-pmh-mcp"
+          ]
+     }
+
+  }
+}
