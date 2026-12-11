@@ -6,7 +6,10 @@ MCPでAIとPostgresを連携させる。
 
 AIにjupyterhubを使わせて地理オブジェクトをplotさせる。
 ```
-<---インターネット側: [OAI-PMH / URL-fetch]--->
+<---                                     インターネット側: [OAI-PMH / URL-fetch]                                --->
+
+                                                        ↑ 
+                                                        ↓ 
 
 |postgres      -設定 1.1|  |jupyterhub   -設定 1.2|               
 |linux         -設定 2                           |                 
