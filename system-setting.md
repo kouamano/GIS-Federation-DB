@@ -261,7 +261,7 @@ OK。
 MCPのツールとして複数のDBが使えることを認識させるため、 https://github.com/kouamano/GIS-Federation-DB/issues/6 のように段階的に会話を構築する必要がある。
 
 以下は上記会話に対応する設定例
-- /home/spark-user/mcp/postgresql/mcp.json.3
+- /home/spark-user/mcp/config/mcp.json.3
   ```
   {
     "mcpServers": {
