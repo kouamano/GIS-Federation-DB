@@ -341,7 +341,7 @@ MCPのツールとして複数のDBが使えることを認識させるため、
 ### 設定 8
 準備中
 
-### 設定 9 （とりあえずcontainerは立てるが利用しない）
+### 設定 9 （Inactive / とりあえずcontainerは立てるが利用しない）
 1. container インストール
    https://github.com/apple/container
 2. container start （確認）
@@ -356,7 +356,7 @@ MCPのツールとして複数のDBが使えることを認識させるため、
 
 
 
-### 設定10 (こちらを選択する)
+### 設定10 （Active）
 #### ロードバランスしない （それぞれを異なるAIとして使う）
 - mac 2 から mac 1 のpostgresへのアクセスを確認する - OK
   ```
