@@ -241,9 +241,9 @@ OAI-PMH用
 - mcp-server-fetch インストール:
   - uvをインストールする
   - mcp-server-fetch をインストールする
-  ```
-  uv tool install mcp-server-fetch
-  ```
+    ```
+    uv tool install mcp-server-fetch
+    ```
 
 - サーバーの設定: つぎの設定を共通ファイルに追加する
   ```
