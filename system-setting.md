@@ -167,6 +167,12 @@ FW → 設定 2
   firewall-cmd --reload
   ```
 
+- jupyterhubのテストユーザー
+  ```
+  name: jupyteruser
+  pass: gisfederation
+  ```
+
 ### 設定 3
 - ポートフォワードする: 5432 -> 54321（postgres）
 - [未設定]ポートフォワードする: 8000 -> 8000（jupyterhub）
