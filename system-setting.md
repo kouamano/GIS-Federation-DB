@@ -183,6 +183,10 @@ FW → 設定 2
   ```
   psql -U dbviewer -h 127.0.0.1 -d postgres -p 54321
   ```
+- mac 1からlocalのjupyterhubへのアクセスを確認する: ブラウザで以下にアクセス（VBoxリブートなしでOK）
+  ```
+  127.0.0.1:8000
+  ```
 
 ### 設定 5
 #### llamaサーバ単体の起動
