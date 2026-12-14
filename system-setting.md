@@ -269,6 +269,24 @@ OAI-PMH用
   }
   ```
 
+opensearch ( https://github.com/opensearch-project/opensearch-mcp-server-py )
+- ビルドdir: /home/spark-user/mcp/opensearch
+- opensearch-mcp-server-py インストール: 既存の仮想環境 llm （コマンド: alm）で作業
+  ```
+  $ alm
+  $ pip install opensearch-mcp-server-py
+  ```
+- 一旦 uvx で opensearch-mcp-server-py　を実行する（キャッシュ登録する、そうしないとllama-serverでタイムアウト）
+  ```
+  $ uvx opensearch-mcp-server-py
+  ```
+- サーバーの設定: つぎの設定を共通ファイルに追加する
+  ```
+  "opensearch": {
+    "command": "/home/spark-user/.local/bin/uvx",
+    "args": ["opensearch-mcp-server-py"]
+  }
+  ```
 
 #### llamaサーバー（+MCPサーバー）起動
 MCP設定すると、api-keyを必須として要求される。
