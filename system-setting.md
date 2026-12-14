@@ -295,7 +295,7 @@ MCP設定すると、api-keyを必須として要求される。
 0.00.923.538 E srv  server_setup: set --api-key, bind to 127.0.0.1, or pass --allow-unauthenticated-tools on a trusted network
 ```
 
-APIキーを設定して起動、これでMCPサーバーも起動しているはず。
+pythonの仮想環境 llm (起動コマンド: alm) でAPIキーを設定して起動、これでMCPサーバーも起動しているはず。
 ```
 ./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config /home/spark-user/mcp/config/mcp.json.3 --api-key "098496FC-30B1-49EA-85A2-5BE1C294589E"
 ```
