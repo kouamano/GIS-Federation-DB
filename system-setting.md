@@ -253,7 +253,7 @@ OAI-PMH用
 単純URLフェッチ
 - ビルドdir: /home/spark-user/mcp/mcp-server-fetch
 - mcp-server-fetch インストール:
-  - uvをインストールする
+  - uvをインストールする: /home/spark-user/.local/ 配下
   - mcp-server-fetch をインストールする
     ```
     uv tool install mcp-server-fetch
