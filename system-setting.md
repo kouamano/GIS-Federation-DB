@@ -394,7 +394,12 @@ MCPのツールとして複数のDBが使えることを認識させるため、
     TCP:169.254.41.44:9931
     ```
 
-
+  - bin/net/scat-jh (jupyterhub)
+    ```
+    socat -d -d \
+    TCP-LISTEN:8000,bind=172.29.1.24,reuseaddr,fork \
+    TCP:169.254.6.201:8000
+    ```
 
 ### 設定11
 - 特に設定はない、mac 2を通してpostgresへの接続を確認する - OK
