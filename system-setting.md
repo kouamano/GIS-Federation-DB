@@ -236,6 +236,9 @@ OAI-PMH用
   
 -  https://github.com/mpasternak/oai-pmh-mcp をインストールする
     - uv をインストールする: /home/spark-user/.local/ 配下
+      ```
+      npm config set prefix ~/.local
+      ```
     - oai-pmh-mcp をインストールする
       ```
       uv tool install oai-pmh-mcp
