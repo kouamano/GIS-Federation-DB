@@ -235,7 +235,7 @@ OAI-PMH用
 - ビルドdir: /home/spark-user/mcp/oai-pmh-mcp
   
 -  https://github.com/mpasternak/oai-pmh-mcp をインストールする
-    - uv をインストールする
+    - uv をインストールする: /home/spark-user/.local/ 配下
     - oai-pmh-mcp をインストールする
       ```
       uv tool install oai-pmh-mcp
@@ -258,7 +258,7 @@ OAI-PMH用
 単純URLフェッチ
 - ビルドdir: /home/spark-user/mcp/mcp-server-fetch
 - mcp-server-fetch インストール:
-  - uvをインストールする: /home/spark-user/.local/ 配下
+  - uvをインストールする（既出）
   - mcp-server-fetch をインストールする
     ```
     uv tool install mcp-server-fetch
