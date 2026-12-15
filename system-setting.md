@@ -357,11 +357,20 @@ MCPのツールとして複数のDBが使えることを認識させるため、
   }
   ```
 
-ui-configを試す:
+
+
+#### ユーザーメッセージの変更
+ユーザーへのメッセージを変更したいが、確実にするにはソースコードを変更するしかなさそうである。
+
+./ui/apps/chat/src/lib/components/app/chat/ChatScreen/ChatScreenGreeting.svelte
+
+一方、 --webui-config-file の指定で挙動を指示できるが、確実ではない。
+
+webui-configを試す:
 ```
-./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config /home/spark-user/mcp/config/mcp.json.6 --ui-config-file /home/spark-user/llm-setting/ui-config.json --api-key 098496FC-30B1-49EA-85A2-5BE1C294589E
+./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config /home/spark-user/mcp/config/mcp.json.6 --webui-config-file /home/spark-user/llm-setting/ui-config.json --api-key 098496FC-30B1-49EA-85A2-5BE1C294589E
 ```
-エラーはないが、読まれているのかわからない。
+
 
 ### 設定 6
 - AIサーバからpostgresへのアクセスを確認する
