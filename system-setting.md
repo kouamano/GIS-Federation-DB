@@ -78,6 +78,9 @@ FW → 設定 2
 python3 nodejs npmをインストール。
 
 npmの環境は ~/.local/
+```
+npm config set prefix ~/.local
+```
 
 jupyterhubのインストール：
 ```
