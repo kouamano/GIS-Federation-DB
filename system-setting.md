@@ -77,6 +77,8 @@ FW → 設定 2
 ### 設定 1.2
 python3 nodejs npmをインストール。
 
+npmの環境は ~/.local/
+
 jupyterhubのインストール：
 ```
 mkdir -p /opt/jupyterhub
