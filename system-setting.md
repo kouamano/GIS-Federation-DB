@@ -182,6 +182,12 @@ FW → 設定 2
   pass: gisfederation
   ```
 
+- jupyteruser をログイン禁止にする
+  ```
+  jupyteruser:x:1001:1001::/home/jupyteruser:/usr/sbin/nologin
+  ```
+
+
 ### 設定 3
 - ポートフォワードする: 5432 -> 54321（postgres）
 - ポートフォワードする: 8000 -> 8000（jupyterhub）
