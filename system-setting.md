@@ -176,7 +176,7 @@ FW → 設定 2
   firewall-cmd --reload
   ```
 
-- jupyterhubのテストユーザー
+- jupyterhubの共通ユーザー
   ```
   name: jupyteruser
   pass: gisfederation
