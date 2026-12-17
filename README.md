@@ -65,7 +65,7 @@ DBのPostGis有効化 ← これはsuper userで
 
 # Table
 ## create
-GISテーブル作成
+テスト用GISテーブル作成
 ```
 /opt/util-linux-2.41/bin/uuidgen --time-v7
 01a1d331-836d-7551-8f15-bda257c9273c #テーブル名
