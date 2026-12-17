@@ -400,13 +400,14 @@ MCPのツールとして複数のDBが使えることを認識させるため、
 
 ./ui/apps/chat/src/lib/components/app/chat/ChatScreen/ChatScreenGreeting.svelte
 
-一方、 --webui-config-file の指定で挙動を指示できるが、確実ではない。
+#### --webui-config
+一方、 --webui-config-file の指定で挙動を指示できるらしい。
 
 webui-configを試す:
 ```
-./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config /home/spark-user/mcp/config/mcp.json.6 --webui-config-file /home/spark-user/llm-setting/ui-config.json --api-key 098496FC-30B1-49EA-85A2-5BE1C294589E
+./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config /home/spark-user/mcp/config/mcp.json.7  --webui-config-file /home/spark-user/llm-setting/ui-config_inf.json --api-key 098496FC-30B1-49EA-85A2-5BE1C294589E
 ```
-内容を変更するとメッセージが変わることがあるので、効いてはいるらしいが有効な指示方法はわからない。
+内容を変更するとメッセージが変わることがあるので、効いてはいるらしいが確実に有効な指示方法はわからい。
 
 ### 設定 6
 - AIサーバからpostgresへのアクセスを確認する
