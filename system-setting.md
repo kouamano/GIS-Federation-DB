@@ -419,7 +419,7 @@ webui-configを試す:
 ```
 内容を変更するとメッセージが変わることがあるので、効いてはいるらしいが確実に有効な指示方法はわからい。
 
-### 設定 5.1
+### 設定 5.2 (使用停止)
 Jupyterのもう一つの候補
 
 1. DGX Dashboard から、llama.cppと同じユーザーでjupyterlabをstartさせる
@@ -444,7 +444,7 @@ Jupyterのもう一つの候補
 ### 設定 8
 準備中
 
-### 設定 9 （Inactive / とりあえずcontainerは立てるが利用しない）
+### 設定 9 （使用停止）
 1. container インストール
    https://github.com/apple/container
 2. container start （確認）
@@ -460,7 +460,7 @@ Jupyterのもう一つの候補
 
 
 
-### 設定10 （Active）
+### 設定10
 #### ロードバランスしない （それぞれを異なるAIとして使う）
 - mac 2 から mac 1 のpostgresへのアクセスを確認する - OK
   ```
