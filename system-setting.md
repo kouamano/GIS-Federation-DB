@@ -496,3 +496,7 @@ Jupyterのもう一つの候補
 - mac 2を通してllama.cppに接続する - OK
   
   ブラウザで 'osamanoina:9931' に接続
+
+- AIサーバからjupyterhubにアクセスしてnotebookを作成できるか試す
+  jupyterのmcpを試すも(https://github.com/datalayer/jupyter-mcp-server ; https://github.com/datalayer/jupyter-mcp-tools)、成功しない。
+  urlフェッチ(POST/GET)でAIにトライさせると、かなり効率が悪いが、簡単な作成なら成功する。
