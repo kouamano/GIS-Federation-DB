@@ -500,3 +500,4 @@ Jupyterのもう一つの候補
 - AIサーバからjupyterhubにアクセスしてnotebookを作成できるか試す
   jupyterのmcpを試すも(https://github.com/datalayer/jupyter-mcp-server ; https://github.com/datalayer/jupyter-mcp-tools)、成功しない。
   urlフェッチ(POST/GET)でAIにトライさせると、かなり効率が悪いが、簡単な作成なら成功する。
+  なお、この場合 tokenを利用する必要がある。
