@@ -208,7 +208,7 @@ FW → 設定 2
   127.0.0.1:8000
   ```
 
-### 設定 5
+### 設定 5.1
 #### llamaサーバ単体の起動
 - 接続元を0.0.0.0で起動（デフォルトは127.0.0.1）
   ```
@@ -410,6 +410,13 @@ webui-configを試す:
 ./build/bin/llama-server -hf unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M --host 0.0.0.0 --mcp-servers-config /home/spark-user/mcp/config/mcp.json.7  --webui-config-file /home/spark-user/llm-setting/ui-config_inf.json --api-key 098496FC-30B1-49EA-85A2-5BE1C294589E
 ```
 内容を変更するとメッセージが変わることがあるので、効いてはいるらしいが確実に有効な指示方法はわからい。
+
+### 設定 5.1
+Jupyterのもう一つの候補
+
+1. DGX Dashboard から、llama.cppと同じユーザーでjupyterlabをstartさせる
+2. ディレクトリ設定を考案中
+
 
 ### 設定 6
 - AIサーバからpostgresへのアクセスを確認する
