@@ -196,9 +196,11 @@ api-tokenの発行：
   pass: gisfederation
   ```
 
-- jupyteruser をログイン禁止にする
+- jupyteruser をログイン禁止にする:
+  
+  /etc/ssh/sshd_config
   ```
-  jupyteruser:x:1001:1001::/home/jupyteruser:/usr/sbin/nologin
+  DenyUsers jupyter
   ```
 
 
