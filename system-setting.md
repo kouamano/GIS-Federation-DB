@@ -201,6 +201,22 @@ api-tokenの発行：
   sshd_config に AllowUsers ディレクティブがすでにあるのでなにもしない
 
 
+- jupyteruserにクオータを設定する
+  - quota on: fstabに加え、grubでも設定する必要がある
+    ```
+    grubby --update-kernel=ALL --args="rootflags=uquota"
+    ```
+    再起動する
+  - quota設定
+    ```
+    # xfs_quota -x -c 'limit bsoft=4.8g bhard=5g jupyteruser' /
+    xfs_quota: Error: could not parse size 4.8g.
+    xfs_quota: unrecognised argument bsoft=4.8g
+    # xfs_quota -x -c 'limit bsoft=1.8g bhard=2g jupyteruser' /home
+    xfs_quota: Error: could not parse size 1.8g.
+    xfs_quota: unrecognised argument bsoft=1.8g
+    ```
+
 ### 設定 3
 - ポートフォワードする: 5432 -> 54321（postgres）
 - ポートフォワードする: 8000 -> 8000（jupyterhub）
