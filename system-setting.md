@@ -1,10 +1,10 @@
 # システム設定の例
 ## 構成例 1
-ローカルネットの他のマシンからpostgres、Jupyterhub、AIサーバにアクセスできる様にする。
+ローカルネットの他のマシンからpostgres☑️、Jupyterhub☑️、AIサーバ☑️にアクセスできる様にする。
 
-MCPでAIとPostgresを連携させる。
+MCPでAIとPostgresを連携させる☑️。
 
-AIにjupyterhubを使わせて地理オブジェクトをplotさせる。
+AIにjupyterhubを使わせて地理オブジェクトをplotさせる☑️（途中つまづくもユーザーの指摘により成功）。
 ```
 <---                                     インターネット側: [OAI-PMH / URL-fetch]                                --->
 
