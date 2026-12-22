@@ -197,6 +197,7 @@ api-tokenの発行：
   ```
 
 - jupyteruser をログイン禁止にする:
+  
   sshd_config に AllowUsers ディレクティブがすでにあるのでなにもしない
 
 
