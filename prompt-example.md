@@ -70,6 +70,8 @@ gisfederationテーブルの一覧を見せてください。
 ```
 172.29.1.24:8000 に token 2bda7ef64281425895a31a4fcbbc2186 をつかって接続し、見えているnotebookを一覧して下さい。
 ```
+ここで、 172.29.1.24:8000 に id: jupyteruser ; pass: gisfederation をつかってログイン。
+
 
 ```
 GIS_example.ipynb を参考に、同じDBから最初の100件のジオメトリ情報を取得し、一つの地図上にマークするnotebookを作ってください。もとのnotebookはそのまま残してください。
