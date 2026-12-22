@@ -200,7 +200,7 @@ api-tokenの発行：
   
   /etc/ssh/sshd_config
   ```
-  DenyUsers jupyter
+  DenyUsers jupyteruser
   ```
 
 
