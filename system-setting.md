@@ -190,7 +190,7 @@ api-tokenの発行：
   firewall-cmd --reload
   ```
 
-- jupyterhubの共通ユーザー
+- jupyterhubの専用ユーザー
   ```
   name: jupyteruser
   pass: gisfederation
