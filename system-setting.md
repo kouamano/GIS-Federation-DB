@@ -509,9 +509,10 @@ Jupyterのもう一つの候補
   
   ブラウザで 'osamanoina:9931' に接続
 
-- AIサーバからjupyterhubにアクセスしてnotebookを作成できるか試す
+- AIサーバからjupyterhubにアクセスしてnotebookを作成できるか試す - OK
+  
   jupyterのmcpを試すも(https://github.com/datalayer/jupyter-mcp-server ; https://github.com/datalayer/jupyter-mcp-tools)、成功しない。
-  urlフェッチ(POST/GET)でAIにトライさせると、かなり効率が悪いが、簡単な作成なら成功する。
+  urlフェッチ(POST/GET)でAIにトライさせると、効率が悪いものの成功する。
   なお、この場合 tokenを利用する必要がある。
 
 
