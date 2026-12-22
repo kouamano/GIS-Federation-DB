@@ -102,7 +102,13 @@ http-proxyのインストール：
 npm install -g configurable-http-proxy
 ```
 
-ひとまずの設定：linuxユーザーでのログイン
+ひとまずの設定：linuxユーザーでのログインとする
+
+専用ユーザーの作成（ローカルユーザー）：
+- id: jupyteruser
+- pass: gisfederation
+- 当該のjupyterインストールdirを上記ユーザーの所有にする
+- ログイン禁止にする: /sbin/nologin だとjupyterの利用機能が制限されるので、sshのログインを禁止する
 
 設定ファイル用dir：
 ```
@@ -166,13 +172,8 @@ systemdへの登録:
 
 FW → 設定 2
 
-テスト用ユーザーの作成（ローカルユーザー）：
-- id: jupyteruser
-- pass: gisfederation
-
 確認：
 - ローカルのブラウザで確認 → ログインまで確認
-
 
 api-tokenの発行：
 - http://127.0.0.1:8000/hub/token にアクセス
