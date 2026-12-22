@@ -102,9 +102,9 @@ http-proxyのインストール：
 npm install -g configurable-http-proxy
 ```
 
-ひとまずの設定：linuxユーザーでのログインとする
+ひとまずの設定：linuxローカルユーザーでのログインとする
 
-専用ユーザーの作成（ローカルユーザー）：
+専用ユーザーの作成：
 - id: jupyteruser
 - pass: gisfederation
 - 当該のjupyterインストールdirを上記ユーザーの所有にする
