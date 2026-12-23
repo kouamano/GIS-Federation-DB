@@ -539,8 +539,9 @@ Jupyterのもう一つの候補
 
 そのメッセージは
 
-./ui/apps/chat/src/lib/components/app/chat/ChatScreen/ChatScreenGreeting.svelte
+./ui/apps/chat/src/lib/components/app/chat/ChatScreen/ChatScreenGreeting.svelte (v1.1.0)
 
-にあるが、変更・ビルドしても反映されない。
+にあるが、直接の cmake 対象でなく、別途 npm (>=20)でビルドする必要があるらしい。
+その後、さらに cmake する必要がある。
 
 ## neo4j連携
