@@ -64,7 +64,7 @@ gis フィールドはPostGIS形式のデータです。 この gis フィール
 
 ## GBIFデータをjupyterで一括プロット
 ```
-gisfederationテーブルの一覧を見せてください。
+gisfederationデータベースのgisfederationテーブルの内容を見せてください。
 ```
 
 ```
