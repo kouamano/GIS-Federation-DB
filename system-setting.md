@@ -416,14 +416,8 @@ MCPのツールとして複数のDBが使えることを認識させるため、
   ```
 
 
-
-#### ユーザーメッセージの変更
-ユーザーへのメッセージを変更したいが、確実にするにはソースコードを変更するしかなさそうである。
-
-./ui/apps/chat/src/lib/components/app/chat/ChatScreen/ChatScreenGreeting.svelte
-
 #### --webui-config
-一方、 --webui-config-file の指定で挙動を指示できるらしい。
+--webui-config-file の指定で挙動を指示できるらしい。
 
 webui-configを試す:
 ```
@@ -540,5 +534,13 @@ Jupyterのもう一つの候補
 
 
 ## llama.cpp UIのメッセージ改変
+
+ユーザーへのメッセージを変更するにはソースコードを書き換え再ビルドするしかなさそうである。
+
+そのメッセージは
+
+./ui/apps/chat/src/lib/components/app/chat/ChatScreen/ChatScreenGreeting.svelte
+
+にあるが、変更・ビルドしても反映されない。
 
 ## neo4j連携
