@@ -451,7 +451,12 @@ Jupyterのもう一つの候補
 
 
 ### 設定 7
-準備中
+#### llama-server単体の起動
+```
+./build/bin/llama-server -hf unsloth/Qwen3-Coder-Next-GGUF:UD-Q4_K_XL --host 0.0.0.0
+```
+
+メッセージ変更:
 
 ### 設定 8
 準備中
