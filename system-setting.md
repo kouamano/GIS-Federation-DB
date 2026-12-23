@@ -476,7 +476,6 @@ Jupyterのもう一つの候補
 
 
 
-
 ### 設定10
 パケットフィルターをかける（pfctl）
 
@@ -506,6 +505,13 @@ Jupyterのもう一つの候補
     TCP:169.254.41.44:9931
     ```
 
+  - bin/net/scat-ai2 (llama.cpp)
+    ```
+    socat -d -d \
+    TCP-LISTEN:19931,bind=172.29.1.24,reuseaddr,fork \
+    TCP:169.254.41.45:9931
+    ```
+  
   - bin/net/scat-jh (jupyterhub)
     ```
     socat -d -d \
