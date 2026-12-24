@@ -82,6 +82,12 @@ psql -U gisuser -h localhost -d 01a1d2e2-5476-74e6-982b-6158fd9d9006
 INSERT 0 1
 ```
 
+geometorycollection に polygon を入れてみる
+```
+01a1d2e2-5476-74e6-982b-6158fd9d9006=# INSERT INTO "01a1d331-836d-7551-8f15-bda257c9273c" (tuple_id,gis) VALUES ('019a0000-0000-7000-8000-100000000001',ST_GeomFromText('GEOMETRYCOLLECTION(POLYGON((130.550 31.590, 130.560 31.590, 130.560 31.600, 130.550 31.600, 130.550 31.590)),POINT(139.7 35.6),POINT(139.7 35.6))'));
+```
+
+
 OK↓ ただし、バイナリ形式で表示される。
 ```
 01a1d2e2-5476-74e6-982b-6158fd9d9006=> select * from "01a1d331-836d-7551-8f15-bda257c9273c";
