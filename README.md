@@ -44,6 +44,7 @@ psql -U dbviewer -h localhost -d postgres
 ```
 
 # DB
+まず、initdbする。
 ## create
 全体管理用DB作成（全体でひとつだけ、DB名/テーブル名がUUIDになるので補助情報として）
 ```
