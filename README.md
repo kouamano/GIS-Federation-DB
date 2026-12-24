@@ -15,6 +15,8 @@ postgresql18-server.aarch64                          18.6-1.0.1.el10_2          
 - dbviewer : read-only user
 
 ## create
+まず、initdbする。
+
 ここで、データベースユーザーのパスワードログインを可能にする。
 
 ファイル: /var/lib/pgsql/data/pg_hba.conf を以下の様に書き換え
@@ -44,7 +46,6 @@ psql -U dbviewer -h localhost -d postgres
 ```
 
 # DB
-まず、initdbする。
 ## create
 全体管理用DB作成（全体でひとつだけ、DB名/テーブル名がUUIDになるので補助情報として）
 ```
