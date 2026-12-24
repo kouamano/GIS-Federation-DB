@@ -454,10 +454,10 @@ Jupyterのもう一つの候補
 ./build/bin/llama-server -hf unsloth/Qwen3-Coder-Next-GGUF:UD-Q4_K_XL --host 0.0.0.0
 ```
 
-メッセージ変更:
+
 
 ### 設定 8
-準備中
+
 
 ### 設定 9 （使用停止）
 1. container インストール
@@ -528,9 +528,9 @@ Jupyterのもう一つの候補
 
 - AIサーバからjupyterhubにアクセスしてnotebookを作成できるか試す - OK
   
-  jupyterのmcpを試すも(https://github.com/datalayer/jupyter-mcp-server ; https://github.com/datalayer/jupyter-mcp-tools)、成功しない。
-  urlフェッチ(POST/GET)でAIにトライさせると、効率が悪いものの成功する。
-  なお、この場合 tokenを利用する必要がある。
+  jupyterのmcpを試すも( https://github.com/datalayer/jupyter-mcp-server ; https://github.com/datalayer/jupyter-mcp-tools )、成功しない。
+  urlフェッチ(POST/GET)でAIにトライさせると、効率が悪いものの成功する。なお、この場合 tokenを利用する必要がある。
+  プロンプト例については prompt-example.md を参照。
 
 
 # Appendix
