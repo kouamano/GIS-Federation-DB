@@ -522,6 +522,11 @@ Jupyterのもう一つの候補
   ```
   psql -U dbviewer -h osamanoina -d postgres -p 54321
   ```
+
+- mac 2を通してjupyterhubに接続する - OK
+
+  ブラウザで 'osamanoina:8000' に接続
+
 - mac 2を通してllama.cppに接続する - OK
   
   ブラウザで 'osamanoina:9931' に接続
