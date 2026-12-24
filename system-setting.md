@@ -40,6 +40,9 @@ AIにjupyterhubを使わせて地理オブジェクトをplotさせる☑️（�
 ### 設定 1.1
 すでに必要なDB・テーブル・ユーザーは作成済みである前提。
 
+実際のDB操作については README.md を参照。
+
+
 pg_hba.conf の設定: アクセス元のIPアドレスを許可する
 ```
   host    all             all             10.0.2.2/24            scram-sha-256 #ホストからのパスワードログインを許可
@@ -79,7 +82,6 @@ GRANT
 
 FW → 設定 2
 
-実際のDB操作については README.md を参照。
 
 ### 設定 1.2
 python3 nodejs npmをインストール。
