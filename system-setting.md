@@ -79,6 +79,8 @@ GRANT
 
 FW → 設定 2
 
+実際のDB操作については README.md を参照。
+
 ### 設定 1.2
 python3 nodejs npmをインストール。
 
