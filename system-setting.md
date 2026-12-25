@@ -481,7 +481,7 @@ Jupyterのもう一つの候補
   
   /etc/pf.anchors/osamanoina
   ```
-  pass in quick on en18 proto tcp from any to any port { 22, 80, 8080, 443, 54321, 9931, 19931 }
+  pass in quick on en18 proto tcp from any to any port { 22, 80, 8000, 8080, 443, 54321, 9931, 19931 }
   ```
 
 - フィルターをONにする
