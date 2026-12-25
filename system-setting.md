@@ -481,7 +481,7 @@ Jupyterのもう一つの候補
   
   /etc/pf.anchors/osamanoina
   ```
-  pass in quick on en18 proto tcp from any to any port { 22, 80, 443, 54321, 9931, 19931 }
+  pass in quick on en18 proto tcp from any to any port { 22, 80, 8080, 443, 54321, 9931, 19931 }
   ```
 
 - フィルターをONにする
@@ -552,6 +552,35 @@ Jupyterのもう一つの候補
 ## llama.cpp UIのメッセージ改変
 
 以下の様に考えていたが、ページを作って\<iframe\>で読み込むほうが簡単。
+
+index.html
+```
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"></meta>
+</head>
+<body>
+<H1>Kadai GIS Federation Service</H1>
+<h2>Available services</h2>
+Database<br>
+<ul>
+<li>gbif-fish : GBIF魚類データベース/提供元:本村浩之</li>
+</ul>
+
+<br>Use API Key:098496FC-30B1-49EA-85A2-5BE1C294589E to connect AI.<br>
+
+<iframe src="http://172.29.1.24:9931" width="800" height="800"></iframe>
+</body>
+</html>
+```
+
+サーバースタート
+
+python環境に入り、
+```
+python3 -m http.server 8080 --bind 0.0.0.0
+```
 
 ---
 
