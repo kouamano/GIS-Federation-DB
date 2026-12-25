@@ -478,6 +478,7 @@ Jupyterのもう一つの候補
 パケットフィルターをかける（pfctl）
 
 - フィルターファイルに以下を設定:
+  /etc/pf.anchors/osamanoina
   ```
   pass in quick on en18 proto tcp from any to any port { 22, 80, 443, 54321, 9931, 19931 }
   ```
