@@ -582,6 +582,15 @@ python環境に入り、
 python3 -m http.server 8080 --bind 0.0.0.0
 ```
 
+最初の許可を求められるのが面倒なら以下を行っておく
+```
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw \
+  --add "$(which python3)"
+
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw \
+  --unblockapp "$(which python3)"
+```
+
 ---
 
 ユーザーへのメッセージを変更するにはソースコードを書き換え再ビルドするしかなさそうである。
