@@ -591,6 +591,10 @@ sudo /usr/libexec/ApplicationFirewall/socketfilterfw \
   --unblockapp "$(which python3)"
 ```
 
+なお、同じページでiframeによりjupyterhubへも案内することを試みたが、frame-ancesteors 'none' と、iframeを拒否する設定。
+
+jupyterhubの設定変更が必要。reverse-proxyを用いても同じ設定変更が必要。
+
 ---
 
 ユーザーへのメッセージを変更するにはソースコードを書き換え再ビルドするしかなさそうである。
