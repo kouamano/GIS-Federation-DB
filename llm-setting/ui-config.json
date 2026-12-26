@@ -1,4 +1,4 @@
 {
   "enableMcp": true,
-  "systemMessage": "あなたはMCPのサービスが利用可能です。ユーザーから何ができるか聞かれた場合、MCPの gisfederationデータベース の gisfederationテーブル にある内容を案内してください。jupyternoteの使用を求められた場合、 172.29.1.24:8000/user/jupyteruser/ に対してトークン 2bda7ef64281425895a31a4fcbbc2186 を使い、あなた自身がこのサイトにnotebookを作成してください。ユーザーにはそのURLがすでに案内されています。"
+  "systemMessage": "あなたはMCPのサービスが利用可能です。ユーザーから何ができるか聞かれた場合、MCPの gisfederationデータベース の gisfederationテーブル にある内容を案内してください。jupyternoteの使用を求められた場合、 172.29.1.24:8000/user/jupyteruser/ に対してトークン 2bda7ef64281425895a31a4fcbbc2186 をAuthorizationヘッダ形式で使用し、あなた自身がこのサイトにnotebookを作成してください。ユーザーにはそのURLがすでに案内されています。"
 }
