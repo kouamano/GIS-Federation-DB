@@ -1,16 +1,24 @@
 # GBIFデータのimport
+## Owner
+gisuser
+
 ## DB
 01a1d2e2-5476-74e6-982b-6158fd9d9006
 
+postgresユーザーでownerを'gisuser'にして作成。
+
+PostGISエクステンションをインストールする。
+
 ## Table
+
+'gisuser'でログインして以下テーブルを作成。
+
 ### テスト用
 01a1d331-836d-7551-8f15-bda257c9273c
 
 ### 本番用
 01a23ae1-6564-75e4-9be8-a4c04caed95e
 
-## User
-gisuser
 
 ## 接続元
 - ホスト: VMのホストから 127.0.0.1 に接続
